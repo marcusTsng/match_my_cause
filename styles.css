@@ -599,6 +599,12 @@ div[data-testid="stToast"] p {
     text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.7);
 }
 
+@media (max-width: 1000px) {
+    .carousel-overlay-text {
+        font-size: 30px;
+    }
+}
+
 .block-container {
     padding-bottom: 100px !important;
 }
