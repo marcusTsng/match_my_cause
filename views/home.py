@@ -67,10 +67,10 @@ with st.container(key="aboutUs", border=True):
 
     aboutColumns1 = st.columns([6,4], gap="medium")
     with aboutColumns1[0]:
-        st.header("Who are we?")
-        st.write("We are Jonathan Zeppezaur and Marcus Tsang, two senior high school students taking the IBDP with a passion for programming that aspire to use our skills to make a difference in the world.")
+        st.header("Who Are We?")
+        st.write("We are Jonathan Zeppezaur (Lead Developer) and Marcus Tsang (Assisting Developer), two senior high school students taking the IBDP with a passion for programming that aspire to use our skills to make a difference in the world. ")
         st.header("What is MatchMyCause?")
-        st.write("MatchMyCause is a project created by two high school students as their CAS Major Project for the IBDP. MatchMyCause streamlines the connection between charities and volunteers, providing a single location where charities can be posted and found. Our mission is to make charities accessible, so that students like us can help make a difference, and so that charities get the support they deserve.")
+        st.write("MatchMyCause is a project we created as a CAS Major Project for IBDP, created with Streamlit. The web application streamlines the connection between charities and volunteers, providing a single location where charities and organisations can be posted and found. Users can sift through a wide assortment of listed charities, view information, and offer support. Organisations can input charity information, where it is automatically filed into a secure database and formatted to be displayed on the website publicly. Our mission is to make charities accessible, so that students like us can help make a difference, and so that charities get the support they deserve. ")
     with aboutColumns1[1]:
         st.space("xxsmall")
         with st.container(border=True, key="aboutUsImage1"):
