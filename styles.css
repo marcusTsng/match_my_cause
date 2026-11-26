@@ -251,16 +251,10 @@ div[data-testid="stElementToolbar"] {
     padding: 15px 40px;
 }
 
-.st-key-aboutUsImage1 {
+.st-key-aboutUsImage [data-testid="stImage"] img {
+    object-fit: cover !important;
+    background: red;
     aspect-ratio: 4/3;
-}
-
-.st-key-aboutUsImage2 {
-    aspect-ratio: 3/4;
-}
-
-.st-key-aboutUsImage3 {
-    aspect-ratio: 3/4;
 }
 
 .st-key-searchContainer {
