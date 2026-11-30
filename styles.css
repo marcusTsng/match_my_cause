@@ -200,6 +200,12 @@ div[data-testid="stElementToolbar"] {
     margin-top: -5px;
 }
 
+.cardTitle {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
 .cardDesc {
     display: -webkit-box;
     -webkit-box-orient: vertical;
