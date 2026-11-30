@@ -56,7 +56,7 @@ with st.container(key="trendingCarousel"):
 if "searchBarData" not in st.session_state:
     st.session_state["searchBarData"] = ""
 with st.container(key="searchBarContainer"):
-    searchTerm = st.text_input("", icon=":material/search:", placeholder="Search for charities...", key="searchBar")
+    searchTerm = st.text_input("Search Bar", icon=":material/search:", placeholder="Search for charities...", key="searchBar", label_visibility="hidden")
     if searchTerm:
         st.session_state["searchBarData"] = searchTerm
         st.switch_page("views/discover.py")

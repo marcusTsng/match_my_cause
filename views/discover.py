@@ -38,7 +38,7 @@ else:
     searchContents = ""
 
 with st.container(key="searchContainer", height=140):
-    searchQuery = st.text_input("", searchContents, icon=":material/search:", placeholder="Search names, tags, categories...", key="searchBox")
+    searchQuery = st.text_input("Search Bar", searchContents, icon=":material/search:", placeholder="Search names, tags, categories...", key="searchBox", label_visibility="hidden")
 
 if searchQuery or searchContents:
     charities = searchFunction(searchQuery.lower())
