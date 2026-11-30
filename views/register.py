@@ -79,7 +79,7 @@ with st.container(key="registerPage"):
 
         st.markdown("**:red[* Indicates required fields.]**")
 
-        with st.container(key='submitContainer'):
+        with st.container(key="submitContainer"):
             submitted = st.button("**Submit**", width='stretch', type='primary')
             if submitted:
                 if alreadySubmitted:
@@ -96,3 +96,7 @@ with st.container(key="registerPage"):
                         st.toast("Something went wrong...", icon=":material/warning:")
                 else:
                     st.toast("Please ensure that all fields have been filled out, and that your Logo and Image 1 are displaying properly.", icon=":material/warning:")
+
+        st.divider()
+        with st.container(key="registerTerms"):
+            st.write("**Some things to keep in mind:**\n* By providing us your brand images and assets, you are giving us permission to display these on our website. These will not be used for advertising MatchMyCause.\n* We will neither collect nor process any funds, and the ‘Donate’ button on our website will link directly to your charity’s official page.\n* If you wish to update the details of your charity on MatchMyCause or remove it entirely, feel free to do so by contacting us via info.matchmycause@gmail.com.\n* The inclusion of your organisation on MatchMyCause is strictly a directory listing designed to guide users towards your charity and does not imply a partnership.")

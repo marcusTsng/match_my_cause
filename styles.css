@@ -515,6 +515,11 @@ div[class*="st-key-discoverDonate"]:hover a {
     margin: 0 auto;
 }
 
+.st-key-registerTerms {
+    width: 98%;
+    margin: 0 auto;
+}
+
 div[class*="st-key-imageContainer"] {
     background: white;
     border-radius: 10px;
