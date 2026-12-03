@@ -29,13 +29,13 @@ if "id" in parameters:
                     st.switch_page("views/discover.py")
 
         carouselImages = [charity.image1URL]
-        if charity.image2URL != "":
+        if charity.image2URL != "nan":
             carouselImages.append(charity.image2URL)
-        if charity.image3URL != "":
+        if charity.image3URL != "nan":
             carouselImages.append(charity.image3URL)
-        if charity.image4URL != "":
+        if charity.image4URL != "nan":
             carouselImages.append(charity.image4URL)
-        if charity.image5URL != "":
+        if charity.image5URL != "nan":
             carouselImages.append(charity.image5URL)
 
         if 'carouselInd' not in st.session_state:
