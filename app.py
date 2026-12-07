@@ -21,7 +21,7 @@ with st.container(key="logo"):
         with open("images/MatchMyCause Logo.svg", "r") as f:
             svgCode = f.read()
         st.markdown(
-            f'<a href="/" target="_top">'
+            f'<a href="." target="_self">'
             f'  {svgCode}'
             f'</a>',
             unsafe_allow_html=True,
