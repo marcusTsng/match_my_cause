@@ -83,7 +83,7 @@ div[data-testid="stElementToolbar"] {
 
 .st-key-registerContainer {
     position: fixed;
-    bottom: 30px;
+    bottom: 60px;
     right: 35px;
     width: 60px;
 }
@@ -690,6 +690,10 @@ div[data-testid="stToast"] p {
 .st-key-charityButton1 a p,
 .st-key-charityButton2 a p {
     font-weight: bold;
+}
+
+.st-key-charityButton1 a p {
+    color: white;
 }
 
 .st-key-charityButton1 a:hover {
